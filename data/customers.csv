@@ -1,0 +1,21 @@
+customer_id,first_name,last_name,email,gender,age,city,state,signup_date,loyalty_tier
+C001,James,Carter,james.carter@email.com,Male,34,Miami,FL,2021-03-15,Gold
+C002,Sofia,Reyes,sofia.reyes@email.com,Female,27,Austin,TX,2022-06-01,Silver
+C003,Marcus,Lee,marcus.lee@email.com,Male,45,Chicago,IL,2020-11-20,Platinum
+C004,Aisha,Patel,aisha.patel@email.com,Female,31,New York,NY,2021-08-10,Gold
+C005,Tyler,Brown,tyler.brown@email.com,Male,22,Los Angeles,CA,2023-01-05,Bronze
+C006,Priya,Nair,priya.nair@email.com,Female,38,Seattle,WA,2020-05-18,Platinum
+C007,Derek,Wilson,derek.wilson@email.com,Male,29,Houston,TX,2022-09-23,Silver
+C008,Leila,Hassan,leila.hassan@email.com,Female,41,Phoenix,AZ,2021-12-30,Gold
+C009,Ryan,Kim,ryan.kim@email.com,Male,25,Denver,CO,2023-03-14,Bronze
+C010,Natalie,Moore,natalie.moore@email.com,Female,36,Boston,MA,2021-07-07,Gold
+C011,Chris,Evans,chris.evans@email.com,Male,50,Atlanta,GA,2020-02-14,Platinum
+C012,Yasmin,Torres,yasmin.torres@email.com,Female,28,Dallas,TX,2022-04-19,Silver
+C013,Brian,Scott,brian.scott@email.com,Male,33,San Diego,CA,2021-10-01,Gold
+C014,Fatima,Ali,fatima.ali@email.com,Female,44,Detroit,MI,2020-08-25,Platinum
+C015,Jordan,Adams,jordan.adams@email.com,Male,26,Portland,OR,2023-02-11,Bronze
+C016,Mei,Zhang,mei.zhang@email.com,Female,39,San Jose,CA,2021-01-17,Gold
+C017,Kevin,Johnson,kevin.johnson@email.com,Male,31,Nashville,TN,2022-07-08,Silver
+C018,Amara,Diallo,amara.diallo@email.com,Female,24,Philadelphia,PA,2023-04-22,Bronze
+C019,Samuel,White,samuel.white@email.com,Male,47,Columbus,OH,2020-06-30,Platinum
+C020,Olivia,Martin,olivia.martin@email.com,Female,35,Charlotte,NC,2021-09-03,Gold

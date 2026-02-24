@@ -1,0 +1,21 @@
+product_id,product_name,category,subcategory,unit_cost,unit_price,stock_qty
+P001,Wireless Noise-Cancelling Headphones,Electronics,Audio,45.00,129.99,320
+P002,Mechanical Gaming Keyboard,Electronics,Peripherals,38.00,89.99,215
+P003,Yoga Mat Pro,Sports & Fitness,Yoga,12.00,39.99,500
+P004,Stainless Steel Water Bottle,Kitchen,Drinkware,7.50,24.99,750
+P005,Running Shoes - Men's,Footwear,Athletic,42.00,109.99,180
+P006,Smart Fitness Tracker,Electronics,Wearables,55.00,149.99,140
+P007,Resistance Band Set,Sports & Fitness,Training,8.00,29.99,620
+P008,Bluetooth Portable Speaker,Electronics,Audio,25.00,69.99,280
+P009,Women's Leggings,Apparel,Activewear,14.00,44.99,430
+P010,Laptop Stand Adjustable,Electronics,Peripherals,18.00,49.99,310
+P011,Organic Green Tea (50 bags),Grocery,Beverages,4.50,14.99,900
+P012,Non-Stick Cookware Set,Kitchen,Cookware,35.00,89.99,175
+P013,USB-C Hub 7-in-1,Electronics,Peripherals,15.00,44.99,390
+P014,Running Shoes - Women's,Footwear,Athletic,40.00,104.99,200
+P015,Whey Protein Powder,Sports & Fitness,Nutrition,22.00,54.99,340
+P016,Air Purifier Compact,Home & Living,Air Quality,60.00,139.99,120
+P017,Scented Soy Candle Set,Home & Living,Decor,9.00,32.99,480
+P018,Digital Kitchen Scale,Kitchen,Tools,10.00,27.99,560
+P019,Foam Roller Deep Tissue,Sports & Fitness,Recovery,11.00,34.99,400
+P020,Wireless Charging Pad,Electronics,Accessories,12.00,35.99,350

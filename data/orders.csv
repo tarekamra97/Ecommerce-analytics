@@ -1,0 +1,61 @@
+order_id,customer_id,order_date,status,payment_method,shipping_state,discount_pct
+O0001,C003,2024-01-03,Delivered,Credit Card,IL,0.10
+O0002,C011,2024-01-05,Delivered,PayPal,GA,0.00
+O0003,C001,2024-01-07,Delivered,Credit Card,FL,0.05
+O0004,C006,2024-01-09,Delivered,Debit Card,WA,0.15
+O0005,C014,2024-01-11,Delivered,Credit Card,MI,0.00
+O0006,C019,2024-01-14,Delivered,PayPal,OH,0.10
+O0007,C004,2024-01-16,Delivered,Credit Card,NY,0.05
+O0008,C016,2024-01-18,Returned,Debit Card,CA,0.00
+O0009,C010,2024-01-20,Delivered,Credit Card,MA,0.10
+O0010,C013,2024-01-23,Delivered,PayPal,CA,0.00
+O0011,C003,2024-02-01,Delivered,Credit Card,IL,0.15
+O0012,C001,2024-02-04,Delivered,Credit Card,FL,0.05
+O0013,C006,2024-02-06,Delivered,PayPal,WA,0.00
+O0014,C011,2024-02-09,Cancelled,Credit Card,GA,0.00
+O0015,C004,2024-02-12,Delivered,Debit Card,NY,0.10
+O0016,C020,2024-02-14,Delivered,Credit Card,NC,0.05
+O0017,C008,2024-02-17,Delivered,PayPal,AZ,0.00
+O0018,C014,2024-02-20,Delivered,Credit Card,MI,0.10
+O0019,C019,2024-02-22,Delivered,Debit Card,OH,0.15
+O0020,C002,2024-02-25,Returned,Credit Card,TX,0.00
+O0021,C016,2024-03-01,Delivered,Credit Card,CA,0.05
+O0022,C003,2024-03-04,Delivered,PayPal,IL,0.10
+O0023,C006,2024-03-07,Delivered,Credit Card,WA,0.00
+O0024,C010,2024-03-10,Delivered,Debit Card,MA,0.05
+O0025,C011,2024-03-13,Delivered,Credit Card,GA,0.15
+O0026,C001,2024-03-16,Delivered,PayPal,FL,0.00
+O0027,C013,2024-03-19,Delivered,Credit Card,CA,0.10
+O0028,C004,2024-03-22,Cancelled,Debit Card,NY,0.00
+O0029,C019,2024-03-25,Delivered,Credit Card,OH,0.05
+O0030,C020,2024-03-28,Delivered,PayPal,NC,0.10
+O0031,C006,2024-04-02,Delivered,Credit Card,WA,0.15
+O0032,C014,2024-04-05,Delivered,Credit Card,MI,0.05
+O0033,C003,2024-04-08,Delivered,Debit Card,IL,0.00
+O0034,C016,2024-04-11,Delivered,PayPal,CA,0.10
+O0035,C011,2024-04-14,Delivered,Credit Card,GA,0.05
+O0036,C001,2024-04-17,Delivered,Credit Card,FL,0.00
+O0037,C010,2024-04-20,Returned,Debit Card,MA,0.00
+O0038,C008,2024-04-23,Delivered,Credit Card,AZ,0.15
+O0039,C004,2024-04-26,Delivered,PayPal,NY,0.10
+O0040,C019,2024-04-29,Delivered,Credit Card,OH,0.05
+O0041,C020,2024-05-02,Delivered,Credit Card,NC,0.00
+O0042,C003,2024-05-05,Delivered,PayPal,IL,0.10
+O0043,C006,2024-05-08,Delivered,Credit Card,WA,0.05
+O0044,C013,2024-05-11,Delivered,Debit Card,CA,0.15
+O0045,C011,2024-05-14,Delivered,Credit Card,GA,0.00
+O0046,C016,2024-05-17,Delivered,PayPal,CA,0.10
+O0047,C014,2024-05-20,Cancelled,Credit Card,MI,0.00
+O0048,C001,2024-05-23,Delivered,Credit Card,FL,0.05
+O0049,C010,2024-05-26,Delivered,Debit Card,MA,0.10
+O0050,C019,2024-05-29,Delivered,Credit Card,OH,0.15
+O0051,C004,2024-06-01,Delivered,PayPal,NY,0.00
+O0052,C020,2024-06-04,Delivered,Credit Card,NC,0.05
+O0053,C003,2024-06-07,Delivered,Credit Card,IL,0.10
+O0054,C006,2024-06-10,Returned,Debit Card,WA,0.00
+O0055,C011,2024-06-13,Delivered,Credit Card,GA,0.15
+O0056,C016,2024-06-16,Delivered,PayPal,CA,0.05
+O0057,C008,2024-06-19,Delivered,Credit Card,AZ,0.00
+O0058,C013,2024-06-22,Delivered,Credit Card,CA,0.10
+O0059,C019,2024-06-25,Delivered,Debit Card,OH,0.05
+O0060,C001,2024-06-28,Delivered,Credit Card,FL,0.15
